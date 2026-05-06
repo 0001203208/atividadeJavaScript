@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.erro {
+    border: 2px solid red;
+}
+</style>
+</head>
+
+<body>
+
+<input type="text" id="campo">
+<button onclick="verificar()">Enviar</button>
+
+<script>
+function verificar() {
+    let campo = document.getElementById("campo");
+
+    if (campo.value == "") {
+        campo.classList.add("erro");
+    } else {
+        campo.classList.remove("erro");
+    }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+
+    <style>
+        body {
+           
+            margin-top: 50px;
+        }
+
+        p {
+            font-size: 24px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <p id="texto">Clique no botão para mudar minha fonte </p>
+
+    <button onclick="mudarFonte()">Fonte Maluca</button>
+
+    <script>
+        const fontes = [
+            "Arial",
+            "Courier New",
+            "Georgia",
+            "Times New Roman",
+            "Verdana",
+            "Comic Sans MS",
+            "Impact"
+        ];
+
+        function mudarFonte() {
+            let aleatoria = Math.floor(Math.random() * fontes.length);
+            document.getElementById("texto").style.fontFamily = fontes[aleatoria];
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="tempo">10</p>
+<button onclick="iniciar()">Iniciar</button>
+
+<script>
+let t = 10;
+let intervalo;
+
+function iniciar() {
+    intervalo = setInterval(contar, 1000);
+}
+
+function contar() {
+    t--;
+    document.getElementById("tempo").innerHTML = t;
+
+    if (t == 0) {
+        clearInterval(intervalo);
+        alert("Tempo acabou!");
+    }
+}
+</script>
+
+</body>
+</html>

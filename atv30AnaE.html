@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+
+<style>
+.carta {
+    width: 50px;
+    height: 50px;
+    border: 1px solid black;
+    display: inline-block;
+    text-align: center;
+    line-height: 50px;
+    font-size: 20px;
+    margin: 5px;
+    cursor: pointer;
+}
+</style>
+
+</head>
+<body>
+
+<div class="carta" onclick="revelar(this,0)">?</div>
+<div class="carta" onclick="revelar(this,1)">?</div>
+<div class="carta" onclick="revelar(this,2)">?</div>
+<div class="carta" onclick="revelar(this,3)">?</div>
+
+<script>
+let valores = ["A", "A", "B", "B"];
+let primeira = null;
+let segunda = null;
+
+function revelar(elem, i) {
+    elem.innerHTML = valores[i];
+
+    if (!primeira) {
+        primeira = {elem, i};
+    } else if (!segunda && elem !== primeira.elem) {
+        segunda = {elem, i};
+
+        setTimeout(verificar, 500);
+    }
+}
+
+function verificar() {
+    if (valores[primeira.i] !== valores[segunda.i]) {
+        primeira.elem.innerHTML = "?";
+        segunda.elem.innerHTML = "?";
+    }
+
+    primeira = null;
+    segunda = null;
+}
+</script>
+
+</body>
+</html>

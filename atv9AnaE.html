@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+</head>
+
+<body>
+<button onclick="botao()">Estou feliz</button>
+<p id="textoF" style="display: block; color: white;">
+Parabéns!! uhu
+</p>
+
+<button onclick="triste()">Estou triste</button>
+<p id="textoT" style="display: block; color: white;">
+Nao fique assim nao!!
+</p>
+
+<button onclick="tristonho()">Esconder</button>
+
+<button onclick="felizao()">Mostrar</button>
+<script>
+
+
+function tristonho() {
+
+  document.getElementById("textoT").style.display = "none";
+  document.body.style.backgroundColor = 'blue';
+
+}
+
+function felizao() {
+
+  document.getElementById("textoT").style.display = "block";
+  document.body.style.backgroundColor = 'yellow';
+
+}
+</script>
+
+</body>
+</html>

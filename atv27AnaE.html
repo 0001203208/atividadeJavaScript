@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button onclick="jogar()">Jogar</button>
+
+<script>
+function jogar() {
+    let secreto = Math.floor(Math.random() * 100) + 1;
+    let chute = prompt("Adivinhe o número (1 a 100):");
+
+    if (chute == secreto) {
+        alert(" Acertou!");
+    } else if (chute > secreto) {
+        alert("Muito alto!");
+    } else {
+        alert("Muito baixo!");
+    }
+}
+</script>
+
+</body>
+</html>

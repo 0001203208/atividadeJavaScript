@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<div id="quadrado" onclick="diminuir()" 
+style="width:200px;height:200px;background:red;"></div>
+
+<script>
+function diminuir() {
+  let q = document.getElementById("quadrado");
+  let tamanho = q.offsetWidth - 20;
+
+  if (tamanho <= 0) {
+    q.style.display = "none";
+  } else {
+    q.style.width = tamanho + "px";
+    q.style.height = tamanho + "px";
+  }
+}
+</script>
+
+</body>
+</html>
